@@ -48,4 +48,4 @@ BidZone is a frontend-only demo. It does not use a backend, database, or real au
 
 ## Author
 
-Md. Sujon Uddin · [GitHub](https://github.com/) · [LinkedIn](https://www.linkedin.com/)
+Md. Sujon Uddin · [GitHub](https://github.com/sujonalways) · [LinkedIn](https://www.linkedin.com/in/sujonalways)
