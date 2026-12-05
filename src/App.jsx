@@ -13,7 +13,7 @@ import NotFound from "./pages/NotFound.jsx";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/bidzone">
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<HomePage />} />
